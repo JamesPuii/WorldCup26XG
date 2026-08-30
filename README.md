@@ -28,7 +28,7 @@ The clearest exception: Norway eliminated Brazil in the Round of 16 on 1.05 expe
 
 [FIFA World Cup 2026 Dataset](https://www.kaggle.com/datasets/mominullptr/fifa-world-cup-2026-dataset) (CC0). 104 matches, 48 teams, 11 relational tables.
 
-**Version pinned: downloaded YYYY-MM-DD.** This dataset is revised periodically and tournament totals have changed between releases (goals moved 308 → 310 → 308 across three revisions). Raw CSVs are committed to this repo so results are reproducible.
+**Version pinned: downloaded 2026-08-29.** This dataset is revised periodically and tournament totals have changed between releases (goals moved 308 → 310 → 308 across three revisions). Raw CSVs are committed to this repo so results are reproducible.
 
 A sample of match results was checked against independent sources before publication.
 
@@ -66,16 +66,16 @@ Chart 2 displays six teams, selected as the two largest positive outliers, the l
 
 ```
 sql/
-  01_team_xg_differential.sql   Team-level attacking differential
-  02_match_progression.sql      Per-match cumulative differential (window functions)
-  03_attack_vs_defense.sql      Both-ends quadrant classification
-  04_result_impact.sql          Matches won by the side creating fewer chances
+  xgdifferential.sql   Team-level attacking differential
+  matchprogression.sql      Per-match cumulative differential (window functions)
+  attackvsdefense.sql      Both-ends quadrant classification
+  resultimpact.sql          Matches won by the side creating fewer chances
 data/
   raw/                          Source CSVs as downloaded
-  01_team_xg_differential.csv   Query outputs feeding the dashboard
-  02_match_progression.csv
-  03_attack_vs_defense.csv
-  04_result_impact.csv
+  xgdifferential.csv   Query outputs feeding the dashboard
+  matchprogression.csv
+  attackvsdefense.csv
+  resultimpact.csv
 ```
 
 Written in SQLite. Visualized in Tableau Public.
