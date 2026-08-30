@@ -1,0 +1,49 @@
+team_name,confederation,matches_played,attack_diff,defense_diff,total_diff,quadrant
+Morocco,CAF,6,0.417,0.458,0.875,Overperformed both ends
+Cabo Verde,CAF,4,0.35,0.519,0.869,Overperformed both ends
+Belgium,UEFA,6,0.373,0.424,0.797,Overperformed both ends
+Mexico,CONCACAF,5,0.297,0.413,0.71,Overperformed both ends
+England,UEFA,8,0.622,0.078,0.7,Overperformed both ends
+Netherlands,UEFA,4,0.579,0.067,0.646,Overperformed both ends
+Portugal,UEFA,5,-0.377,0.788,0.411,Defense only
+Côte d'Ivoire,CAF,4,-0.047,0.434,0.387,Defense only
+Japan,AFC,4,0.245,0.128,0.373,Overperformed both ends
+Switzerland,UEFA,6,0.011,0.339,0.35,Overperformed both ends
+South Africa,CAF,4,-0.354,0.646,0.292,Defense only
+Paraguay,CONMEBOL,5,0.053,0.175,0.228,Overperformed both ends
+Congo DR,CAF,4,-0.1,0.323,0.223,Defense only
+USA,CONCACAF,5,0.635,-0.435,0.2,Attack only
+Australia,AFC,4,-0.129,0.321,0.193,Defense only
+Curaçao,CONCACAF,3,0.021,0.132,0.153,Overperformed both ends
+Saudi Arabia,AFC,3,-0.217,0.364,0.147,Defense only
+Croatia,UEFA,4,0.139,-0.004,0.135,Attack only
+Ghana,CAF,4,-0.39,0.5,0.11,Defense only
+France,UEFA,8,0.148,-0.077,0.071,Attack only
+Argentina,CONMEBOL,8,0.32,-0.258,0.062,Attack only
+Sweden,UEFA,4,0.182,-0.123,0.059,Attack only
+Austria,UEFA,4,0.303,-0.264,0.04,Attack only
+IR Iran,AFC,3,-0.272,0.302,0.03,Defense only
+Egypt,CAF,5,0.033,-0.052,-0.019,Attack only
+Brazil,CONMEBOL,5,-0.067,0.032,-0.034,Defense only
+Norway,UEFA,6,0.318,-0.375,-0.057,Attack only
+Spain,UEFA,8,-0.418,0.306,-0.112,Defense only
+South Korea,AFC,3,-0.606,0.488,-0.118,Defense only
+New Zealand,OFC,3,0.504,-0.625,-0.121,Attack only
+Bosnia and Herzegovina,UEFA,4,0.248,-0.418,-0.17,Attack only
+Germany,UEFA,4,0.256,-0.452,-0.196,Attack only
+Algeria,CAF,4,-0.058,-0.16,-0.219,Underperformed both ends
+Scotland,UEFA,3,-0.437,0.143,-0.293,Defense only
+Jordan,AFC,3,0.063,-0.424,-0.361,Attack only
+Colombia,CONMEBOL,5,-1.006,0.619,-0.387,Defense only
+Panama,CONCACAF,3,-0.692,0.218,-0.474,Defense only
+Türkiye,UEFA,3,-0.019,-0.465,-0.484,Underperformed both ends
+Senegal,CAF,4,-0.044,-0.501,-0.545,Underperformed both ends
+Canada,CONCACAF,5,-0.128,-0.477,-0.605,Underperformed both ends
+Uzbekistan,AFC,3,0.083,-0.695,-0.612,Attack only
+Uruguay,CONMEBOL,3,-0.559,-0.106,-0.664,Underperformed both ends
+Ecuador,CONMEBOL,4,-0.861,0.046,-0.815,Defense only
+Qatar,AFC,3,-0.059,-0.789,-0.848,Underperformed both ends
+Tunisia,CAF,3,0.016,-0.879,-0.863,Attack only
+Iraq,AFC,3,-0.139,-0.998,-1.137,Underperformed both ends
+Czechia,UEFA,3,-0.661,-0.56,-1.222,Underperformed both ends
+Haiti,CONCACAF,3,-0.55,-1.119,-1.669,Underperformed both ends

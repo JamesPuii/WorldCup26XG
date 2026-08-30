@@ -1,0 +1,209 @@
+team_name,opponent,stage_name,date,match_no,goals_for,xg_for,match_diff,cumulative_diff,matches_played
+Algeria,Argentina,Group Stage,2026-06-16,1,0,0.42,-0.469,-0.469,4
+Algeria,Jordan,Group Stage,2026-06-22,2,2,1.92,-0.143,-0.611,4
+Algeria,Austria,Group Stage,2026-06-27,3,3,1.62,1.192,0.581,4
+Algeria,Switzerland,Round of 32,2026-07-03,4,0,0.73,-0.815,-0.234,4
+Argentina,Algeria,Group Stage,2026-06-16,1,3,2.65,0.043,0.043,8
+Argentina,Austria,Group Stage,2026-06-22,2,2,1.78,0.014,0.056,8
+Argentina,Jordan,Group Stage,2026-06-27,3,3,2.13,0.623,0.679,8
+Argentina,Cabo Verde,Round of 32,2026-07-04,4,3,2.16,0.59,1.269,8
+Argentina,Egypt,Round of 16,2026-07-07,5,3,2.12,0.634,1.903,8
+Argentina,Switzerland,Quarter-finals,2026-07-12,6,3,2.0,0.768,2.671,8
+Argentina,England,Semi-finals,2026-07-15,7,2,1.8,-0.009,2.663,8
+Argentina,Spain,Final,2026-07-19,8,0,0.09,-0.1,2.562,8
+Australia,Türkiye,Group Stage,2026-06-13,1,2,1.48,0.348,0.348,4
+Australia,USA,Group Stage,2026-06-19,2,0,0.32,-0.357,-0.009,4
+Australia,Paraguay,Group Stage,2026-06-25,3,0,0.48,-0.536,-0.544,4
+Australia,Egypt,Round of 32,2026-07-04,4,1,0.87,0.029,-0.515,4
+Austria,Jordan,Group Stage,2026-06-16,1,3,1.98,0.79,0.79,4
+Austria,Argentina,Group Stage,2026-06-22,2,0,0.55,-0.614,0.177,4
+Austria,Algeria,Group Stage,2026-06-27,3,3,1.44,1.393,1.57,4
+Austria,Spain,Round of 32,2026-07-03,4,0,0.32,-0.357,1.213,4
+Belgium,Egypt,Group Stage,2026-06-15,1,1,1.58,-0.763,-0.763,6
+Belgium,IR Iran,Group Stage,2026-06-21,2,0,1.45,-1.618,-2.381,6
+Belgium,New Zealand,Group Stage,2026-06-27,3,5,3.25,1.373,-1.008,6
+Belgium,Senegal,Round of 32,2026-07-02,4,3,1.74,1.058,0.05,6
+Belgium,USA,Round of 16,2026-07-07,5,4,2.15,1.601,1.651,6
+Belgium,Spain,Quarter-finals,2026-07-10,6,1,0.37,0.587,2.238,6
+Bosnia and Herzegovina,Canada,Group Stage,2026-06-12,1,1,0.98,-0.094,-0.094,4
+Bosnia and Herzegovina,Switzerland,Group Stage,2026-06-18,2,1,0.88,0.018,-0.076,4
+Bosnia and Herzegovina,Qatar,Group Stage,2026-06-24,3,3,1.48,1.348,1.273,4
+Bosnia and Herzegovina,USA,Round of 32,2026-07-02,4,0,0.25,-0.279,0.994,4
+Brazil,Morocco,Group Stage,2026-06-13,1,1,1.62,-0.808,-0.808,5
+Brazil,Haiti,Group Stage,2026-06-19,2,3,1.16,1.706,0.898,5
+Brazil,Scotland,Group Stage,2026-06-25,3,3,2.18,0.567,1.465,5
+Brazil,Japan,Round of 32,2026-06-29,4,2,1.69,0.114,1.579,5
+Brazil,Norway,Round of 16,2026-07-05,5,1,2.61,-1.913,-0.334,5
+Cabo Verde,Spain,Group Stage,2026-06-15,1,0,0.35,-0.391,-0.391,4
+Cabo Verde,Uruguay,Group Stage,2026-06-21,2,2,1.1,0.772,0.382,4
+Cabo Verde,Saudi Arabia,Group Stage,2026-06-27,3,0,0.42,-0.469,-0.087,4
+Cabo Verde,Argentina,Round of 32,2026-07-04,4,2,0.46,1.487,1.4,4
+Canada,Bosnia and Herzegovina,Group Stage,2026-06-12,1,1,1.35,-0.507,-0.507,5
+Canada,Qatar,Group Stage,2026-06-18,2,6,3.82,1.737,1.231,5
+Canada,Switzerland,Group Stage,2026-06-24,3,1,1.35,-0.507,0.724,5
+Canada,South Africa,Round of 32,2026-06-29,4,1,1.32,-0.473,0.251,5
+Canada,Morocco,Round of 16,2026-07-04,5,0,0.8,-0.893,-0.642,5
+Colombia,Uzbekistan,Group Stage,2026-06-17,1,3,2.1,0.657,0.657,5
+Colombia,Congo DR,Group Stage,2026-06-23,2,1,1.62,-0.808,-0.151,5
+Colombia,Portugal,Group Stage,2026-06-28,3,0,1.62,-1.808,-1.959,5
+Colombia,Ghana,Round of 32,2026-07-04,4,1,2.19,-1.444,-3.403,5
+Colombia,Switzerland,Round of 16,2026-07-07,5,0,1.46,-1.629,-5.032,5
+Congo DR,Portugal,Group Stage,2026-06-17,1,1,1.15,-0.283,-0.283,4
+Congo DR,Colombia,Group Stage,2026-06-23,2,0,0.58,-0.647,-0.931,4
+Congo DR,Uzbekistan,Group Stage,2026-06-28,3,3,2.35,0.378,-0.553,4
+Congo DR,England,Round of 32,2026-07-01,4,1,0.76,0.152,-0.401,4
+Croatia,England,Group Stage,2026-06-17,1,2,1.64,0.17,0.17,4
+Croatia,Panama,Group Stage,2026-06-23,2,1,1.48,-0.652,-0.482,4
+Croatia,Ghana,Group Stage,2026-06-28,3,2,0.42,1.531,1.05,4
+Croatia,Portugal,Round of 32,2026-07-03,4,1,1.34,-0.495,0.554,4
+Curaçao,Germany,Group Stage,2026-06-14,1,1,0.44,0.509,0.509,3
+Curaçao,Ecuador,Group Stage,2026-06-20,2,0,0.08,-0.089,0.42,3
+Curaçao,Côte d'Ivoire,Group Stage,2026-06-26,3,0,0.32,-0.357,0.063,3
+Czechia,South Korea,Group Stage,2026-06-11,1,1,1.12,-0.25,-0.25,3
+Czechia,South Africa,Group Stage,2026-06-18,2,1,1.35,-0.507,-0.756,3
+Czechia,Mexico,Group Stage,2026-06-24,3,0,1.1,-1.228,-1.984,3
+Côte d'Ivoire,Ecuador,Group Stage,2026-06-14,1,1,1.1,-0.228,-0.228,4
+Côte d'Ivoire,Germany,Group Stage,2026-06-20,2,1,0.72,0.197,-0.031,4
+Côte d'Ivoire,Curaçao,Group Stage,2026-06-26,3,2,1.68,0.125,0.094,4
+Côte d'Ivoire,Norway,Round of 32,2026-06-30,4,1,1.15,-0.283,-0.189,4
+Ecuador,Côte d'Ivoire,Group Stage,2026-06-14,1,0,0.95,-1.06,-1.06,4
+Ecuador,Curaçao,Group Stage,2026-06-20,2,0,1.92,-2.143,-3.203,4
+Ecuador,Germany,Group Stage,2026-06-26,3,2,1.28,0.572,-2.631,4
+Ecuador,Mexico,Round of 32,2026-07-01,4,0,0.73,-0.815,-3.446,4
+Egypt,Belgium,Group Stage,2026-06-15,1,1,1.12,-0.25,-0.25,5
+Egypt,New Zealand,Group Stage,2026-06-21,2,3,2.15,0.601,0.351,5
+Egypt,IR Iran,Group Stage,2026-06-27,3,1,0.85,0.051,0.402,5
+Egypt,Australia,Round of 32,2026-07-04,4,1,1.36,-0.518,-0.115,5
+Egypt,Argentina,Round of 16,2026-07-07,5,2,1.54,0.281,0.166,5
+England,Croatia,Group Stage,2026-06-17,1,4,2.92,0.741,0.741,8
+England,Ghana,Group Stage,2026-06-23,2,0,1.12,-1.25,-0.508,8
+England,Panama,Group Stage,2026-06-28,3,2,1.39,0.449,-0.06,8
+England,Congo DR,Round of 32,2026-07-01,4,2,2.04,-0.277,-0.336,8
+England,Mexico,Round of 16,2026-07-06,5,3,1.61,1.203,0.867,8
+England,Norway,Quarter-finals,2026-07-11,6,2,0.96,0.929,1.796,8
+England,Argentina,Semi-finals,2026-07-15,7,1,0.54,0.397,2.193,8
+England,France,Third-place match,2026-07-18,8,6,2.88,2.786,4.979,8
+France,Senegal,Group Stage,2026-06-16,1,3,2.44,0.277,0.277,8
+France,Iraq,Group Stage,2026-06-22,2,3,2.21,0.534,0.811,8
+France,Norway,Group Stage,2026-06-26,3,4,0.96,2.929,3.74,8
+France,Sweden,Round of 32,2026-07-01,4,3,3.17,-0.538,3.202,8
+France,Paraguay,Round of 16,2026-07-04,5,1,1.8,-1.009,2.193,8
+France,Morocco,Quarter-finals,2026-07-09,6,2,3.1,-1.459,0.734,8
+France,Spain,Semi-finals,2026-07-14,7,0,0.3,-0.335,0.399,8
+France,England,Third-place match,2026-07-18,8,4,2.88,0.786,1.185,8
+Germany,Curaçao,Group Stage,2026-06-14,1,7,4.82,1.621,1.621,4
+Germany,Côte d'Ivoire,Group Stage,2026-06-20,2,2,1.85,-0.064,1.557,4
+Germany,Ecuador,Group Stage,2026-06-26,3,1,1.55,-0.73,0.827,4
+Germany,Paraguay,Round of 32,2026-06-30,4,1,0.72,0.197,1.023,4
+Ghana,Panama,Group Stage,2026-06-17,1,1,1.3,-0.451,-0.451,4
+Ghana,England,Group Stage,2026-06-23,2,0,0.89,-0.993,-1.444,4
+Ghana,Croatia,Group Stage,2026-06-28,3,1,0.74,0.174,-1.27,4
+Ghana,Colombia,Round of 32,2026-07-04,4,0,0.26,-0.29,-1.56,4
+Haiti,Scotland,Group Stage,2026-06-13,1,0,1.25,-1.395,-1.395,3
+Haiti,Brazil,Group Stage,2026-06-19,2,0,0.9,-1.004,-2.399,3
+Haiti,Morocco,Group Stage,2026-06-25,3,2,1.12,0.75,-1.649,3
+IR Iran,New Zealand,Group Stage,2026-06-15,1,2,1.88,-0.098,-0.098,3
+IR Iran,Belgium,Group Stage,2026-06-21,2,0,0.62,-0.692,-0.79,3
+IR Iran,Egypt,Group Stage,2026-06-27,3,1,0.92,-0.027,-0.817,3
+Iraq,Norway,Group Stage,2026-06-16,1,1,0.68,0.241,0.241,3
+Iraq,France,Group Stage,2026-06-22,2,0,0.45,-0.502,-0.261,3
+Iraq,Senegal,Group Stage,2026-06-26,3,0,0.14,-0.156,-0.417,3
+Japan,Netherlands,Group Stage,2026-06-14,1,2,1.82,-0.031,-0.031,4
+Japan,Tunisia,Group Stage,2026-06-20,2,4,3.12,0.518,0.487,4
+Japan,Sweden,Group Stage,2026-06-26,3,1,1.12,-0.25,0.237,4
+Japan,Brazil,Round of 32,2026-06-29,4,1,0.23,0.743,0.981,4
+Jordan,Austria,Group Stage,2026-06-16,1,1,0.88,0.018,0.018,3
+Jordan,Algeria,Group Stage,2026-06-22,2,1,0.88,0.018,0.036,3
+Jordan,Argentina,Group Stage,2026-06-27,3,1,0.76,0.152,0.188,3
+Mexico,South Africa,Group Stage,2026-06-11,1,2,1.84,-0.053,-0.053,5
+Mexico,South Korea,Group Stage,2026-06-18,2,1,1.62,-0.808,-0.861,5
+Mexico,Czechia,Group Stage,2026-06-24,3,3,1.27,1.583,0.722,5
+Mexico,Ecuador,Round of 32,2026-07-01,4,2,1.02,0.862,1.583,5
+Mexico,England,Round of 16,2026-07-06,5,2,1.88,-0.098,1.485,5
+Morocco,Brazil,Group Stage,2026-06-13,1,1,1.1,-0.228,-0.228,6
+Morocco,Scotland,Group Stage,2026-06-19,2,1,0.54,0.397,0.17,6
+Morocco,Haiti,Group Stage,2026-06-25,3,4,2.35,1.378,1.547,6
+Morocco,Netherlands,Round of 32,2026-06-30,4,1,1.4,-0.562,0.985,6
+Morocco,Canada,Round of 16,2026-07-04,5,3,1.2,1.661,2.646,6
+Morocco,France,Quarter-finals,2026-07-09,6,0,0.13,-0.145,2.501,6
+Netherlands,Japan,Group Stage,2026-06-14,1,2,1.95,-0.176,-0.176,4
+Netherlands,Sweden,Group Stage,2026-06-20,2,5,3.45,1.15,0.974,4
+Netherlands,Tunisia,Group Stage,2026-06-26,3,3,2.15,0.601,1.575,4
+Netherlands,Morocco,Round of 32,2026-06-30,4,1,0.23,0.743,2.318,4
+New Zealand,IR Iran,Group Stage,2026-06-15,1,2,1.2,0.661,0.661,3
+New Zealand,Egypt,Group Stage,2026-06-21,2,1,0.55,0.386,1.047,3
+New Zealand,Belgium,Group Stage,2026-06-27,3,1,0.48,0.464,1.511,3
+Norway,Iraq,Group Stage,2026-06-16,1,4,2.85,0.82,0.82,6
+Norway,Senegal,Group Stage,2026-06-22,2,3,1.95,0.824,1.643,6
+Norway,France,Group Stage,2026-06-26,3,1,1.3,-0.451,1.193,6
+Norway,Côte d'Ivoire,Round of 32,2026-06-30,4,2,2.02,-0.254,0.939,6
+Norway,Brazil,Round of 16,2026-07-05,5,2,1.05,0.828,1.767,6
+Norway,England,Quarter-finals,2026-07-11,6,1,0.77,0.141,1.908,6
+Panama,Ghana,Group Stage,2026-06-17,1,0,0.75,-0.837,-0.837,3
+Panama,Croatia,Group Stage,2026-06-23,2,0,0.42,-0.469,-1.306,3
+Panama,England,Group Stage,2026-06-28,3,0,0.69,-0.77,-2.076,3
+Paraguay,USA,Group Stage,2026-06-12,1,1,0.88,0.018,0.018,5
+Paraguay,Türkiye,Group Stage,2026-06-19,2,1,0.3,0.665,0.683,5
+Paraguay,Australia,Group Stage,2026-06-25,3,0,0.55,-0.614,0.069,5
+Paraguay,Germany,Round of 32,2026-06-30,4,1,0.42,0.531,0.601,5
+Paraguay,France,Round of 16,2026-07-04,5,0,0.3,-0.335,0.266,5
+Portugal,Congo DR,Group Stage,2026-06-17,1,1,1.78,-0.986,-0.986,5
+Portugal,Uzbekistan,Group Stage,2026-06-23,2,5,3.54,1.05,0.063,5
+Portugal,Colombia,Group Stage,2026-06-28,3,0,0.73,-0.815,-0.751,5
+Portugal,Croatia,Round of 32,2026-07-03,4,2,2.18,-0.433,-1.184,5
+Portugal,Spain,Round of 16,2026-07-06,5,0,0.63,-0.703,-1.887,5
+Qatar,Switzerland,Group Stage,2026-06-13,1,1,0.78,0.13,0.13,3
+Qatar,Canada,Group Stage,2026-06-18,2,0,0.22,-0.246,-0.116,3
+Qatar,Bosnia and Herzegovina,Group Stage,2026-06-24,3,1,0.95,-0.06,-0.176,3
+Saudi Arabia,Uruguay,Group Stage,2026-06-15,1,1,0.85,0.051,0.051,3
+Saudi Arabia,Spain,Group Stage,2026-06-21,2,0,0.25,-0.279,-0.228,3
+Saudi Arabia,Cabo Verde,Group Stage,2026-06-27,3,0,0.38,-0.424,-0.652,3
+Scotland,Haiti,Group Stage,2026-06-13,1,1,0.65,0.275,0.275,3
+Scotland,Morocco,Group Stage,2026-06-19,2,0,0.97,-1.082,-0.808,3
+Scotland,Brazil,Group Stage,2026-06-25,3,0,0.45,-0.502,-1.31,3
+Senegal,France,Group Stage,2026-06-16,1,1,1.05,-0.172,-0.172,4
+Senegal,Norway,Group Stage,2026-06-22,2,2,1.48,0.348,0.177,4
+Senegal,Iraq,Group Stage,2026-06-26,3,5,3.01,1.641,1.818,4
+Senegal,Belgium,Round of 32,2026-07-02,4,2,3.58,-1.995,-0.177,4
+South Africa,Mexico,Group Stage,2026-06-11,1,0,0.52,-0.58,-0.58,4
+South Africa,Czechia,Group Stage,2026-06-18,2,1,1.15,-0.283,-0.864,4
+South Africa,South Korea,Group Stage,2026-06-24,3,1,1.26,-0.406,-1.27,4
+South Africa,Canada,Round of 32,2026-06-29,4,0,0.13,-0.145,-1.415,4
+South Korea,Czechia,Group Stage,2026-06-11,1,2,1.45,0.382,0.382,3
+South Korea,Mexico,Group Stage,2026-06-18,2,0,0.58,-0.647,-0.265,3
+South Korea,South Africa,Group Stage,2026-06-24,3,0,1.39,-1.551,-1.817,3
+Spain,Cabo Verde,Group Stage,2026-06-15,1,0,2.15,-2.399,-2.399,8
+Spain,Saudi Arabia,Group Stage,2026-06-21,2,4,3.28,0.34,-2.06,8
+Spain,Uruguay,Group Stage,2026-06-27,3,1,1.35,-0.507,-2.566,8
+Spain,Austria,Round of 32,2026-07-03,4,3,2.84,-0.169,-2.735,8
+Spain,Portugal,Round of 16,2026-07-06,5,1,1.69,-0.886,-3.621,8
+Spain,Belgium,Quarter-finals,2026-07-10,6,2,2.08,-0.321,-3.942,8
+Spain,France,Semi-finals,2026-07-14,7,2,1.63,0.181,-3.761,8
+Spain,Argentina,Final,2026-07-19,8,1,0.52,0.42,-3.342,8
+Sweden,Tunisia,Group Stage,2026-06-14,1,5,3.12,1.518,1.518,4
+Sweden,Netherlands,Group Stage,2026-06-20,2,1,0.88,0.018,1.536,4
+Sweden,Japan,Group Stage,2026-06-26,3,1,0.95,-0.06,1.476,4
+Sweden,France,Round of 32,2026-07-01,4,0,0.67,-0.748,0.728,4
+Switzerland,Qatar,Group Stage,2026-06-13,1,1,1.54,-0.719,-0.719,6
+Switzerland,Bosnia and Herzegovina,Group Stage,2026-06-18,2,4,2.45,1.266,0.547,6
+Switzerland,Canada,Group Stage,2026-06-24,3,2,0.71,1.208,1.755,6
+Switzerland,Algeria,Round of 32,2026-07-03,4,2,2.52,-0.812,0.943,6
+Switzerland,Colombia,Round of 16,2026-07-07,5,0,1.15,-1.283,-0.34,6
+Switzerland,Argentina,Quarter-finals,2026-07-12,6,1,0.53,0.409,0.068,6
+Tunisia,Sweden,Group Stage,2026-06-14,1,1,0.78,0.13,0.13,3
+Tunisia,Japan,Group Stage,2026-06-20,2,0,0.35,-0.391,-0.261,3
+Tunisia,Netherlands,Group Stage,2026-06-26,3,1,0.62,0.308,0.047,3
+Türkiye,Australia,Group Stage,2026-06-13,1,0,0.72,-0.803,-0.803,3
+Türkiye,Paraguay,Group Stage,2026-06-19,2,0,0.4,-0.446,-1.25,3
+Türkiye,USA,Group Stage,2026-06-25,3,3,1.62,1.192,-0.058,3
+USA,Paraguay,Group Stage,2026-06-12,1,4,2.76,0.92,0.92,5
+USA,Australia,Group Stage,2026-06-19,2,2,1.21,0.65,1.57,5
+USA,Türkiye,Group Stage,2026-06-25,3,2,1.45,0.382,1.952,5
+USA,Bosnia and Herzegovina,Round of 32,2026-07-02,4,2,0.92,0.973,2.925,5
+USA,Belgium,Round of 16,2026-07-07,5,1,0.67,0.252,3.177,5
+Uruguay,Saudi Arabia,Group Stage,2026-06-15,1,1,1.76,-0.964,-0.964,3
+Uruguay,Cabo Verde,Group Stage,2026-06-21,2,2,1.65,0.159,-0.805,3
+Uruguay,Spain,Group Stage,2026-06-27,3,0,0.78,-0.87,-1.676,3
+Uzbekistan,Colombia,Group Stage,2026-06-17,1,1,0.95,-0.06,-0.06,3
+Uzbekistan,Portugal,Group Stage,2026-06-23,2,0,0.42,-0.469,-0.529,3
+Uzbekistan,Congo DR,Group Stage,2026-06-28,3,1,0.2,0.777,0.248,3
