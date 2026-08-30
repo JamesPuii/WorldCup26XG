@@ -4,7 +4,7 @@
 
 Spain won the tournament while scoring fewer goals than their chances warranted. This analysis asks whether the teams who outperformed expected goals were genuinely better finishers or the beneficiaries of variance, and whether it changed any results.
 
-**[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/WorldCup2026xGvsPerformance/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+**[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/james.puii/viz/WorldCup2026xGvsPerformance/Dashboard1)**
 
 ---
 
